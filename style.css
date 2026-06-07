@@ -1,0 +1,680 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap');
+
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ========== HERO ========== */
+.container {
+    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(134, 7, 7, 0.6)), url('HeroBG.png');
+    height: 100vh;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+/* ========== NAVIGATION ========== */
+nav {
+    display: flex;
+    align-items: center;
+    padding: 1rem 3rem;
+    justify-content: space-between;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 999;
+    background-color: rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(5px);
+}
+
+nav a {
+    text-decoration: none;
+    color: red;
+    padding-inline: 1rem;
+    transition: opacity 0.2s;
+}
+
+nav a:hover {
+    opacity: 0.7;
+}
+
+.left-nav {
+    display: flex;
+}
+
+.mid-nav a {
+    font-size: 1.25rem;
+}
+
+.right-nav img {
+    height: 50px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+/* ========== HERO TEXT ========== */
+.mid-info {
+    color: white;
+    padding: 10rem 5rem 0 5rem;
+}
+
+.name {
+    font-size: 5rem;
+    text-transform: uppercase;
+    line-height: 1;
+}
+
+.name span {
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.work {
+    letter-spacing: 2.5px;
+}
+
+/* ========== SECTIONS (shared) ========== */
+.sec-des {
+    background-color: #f9fafb;
+    color: rgb(194, 34, 34);
+    display: flex;
+    align-items: center;
+    padding: 9rem 7.5rem;
+    justify-content: space-between;
+    gap: 3rem;
+}
+
+.sec-des-left {
+    width: 50ch;
+    max-width: 100%;
+}
+
+.sec-des p {
+    line-height: 2;
+}
+
+.sec-des h3 {
+    font-size: 3rem;
+    color: rgb(210, 15, 15);
+}
+
+.sec-des img {
+    width: 30vw;
+    min-width: 250px;
+    border-radius: 50%;
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px,
+        rgba(0, 0, 0, 0.07) 0px 2px 4px,
+        rgba(0, 0, 0, 0.07) 0px 4px 8px,
+        rgba(0, 0, 0, 0.07) 0px 8px 16px,
+        rgba(0, 0, 0, 0.07) 0px 16px 32px,
+        rgba(0, 0, 0, 0.07) 0px 32px 64px;
+    object-fit: cover;
+}
+
+/* Sub-headings in About */
+.sub-heading {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: rgb(180, 20, 20);
+    margin-bottom: 0.5rem;
+}
+
+.list-caption {
+    font-weight: 600;
+    margin-bottom: 0.3rem;
+    color: #222;
+}
+/* ========== ABOUT SECTION REDESIGN ========== */
+.about-intro {
+    margin-bottom: 1.8rem;
+}
+
+/* Two‑column hobby cards */
+.hobbies-columns {
+    display: flex;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+    align-items: stretch;
+}
+
+.hobbies-card {
+    flex: 1;
+    background: #fff;
+    border: 1px solid #f0e0e0;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+    transition: box-shadow 0.25s;
+}
+
+.hobbies-card:hover {
+    box-shadow: 0 6px 18px rgba(220,20,20,0.08);
+}
+
+.card-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #b81212;
+    margin-bottom: 0.8rem;
+    border-bottom: 2px solid #f0e0e0;
+    padding-bottom: 0.4rem;
+}
+
+.compact-list {
+    list-style-position: inside;
+    padding-left: 0;
+    margin: 0;
+}
+
+.compact-list li {
+    margin-bottom: 0.5rem;
+    line-height: 1.5;
+    color: #333;
+}
+
+.compact-list b {
+    color: #b81212;
+}
+
+/* Highlighted "Why" box */
+.why-box {
+    background: linear-gradient(135deg, #0c0909 0%, #1a1212 100%);
+    color: #f0e0e0;
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-top: 1.8rem;
+    border-left: 5px solid #dc1414;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+}
+
+.why-title {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    color: #dc1414;
+}
+
+.why-box p {
+    color: #ddd;
+    line-height: 1.7;
+}
+
+.why-box p b {
+    color: #fff;
+}
+
+/* Responsive – stack cards on small screens */
+@media screen and (max-width: 768px) {
+    .hobbies-columns {
+        flex-direction: column;
+    }
+
+    .hobbies-card {
+        width: 100%;
+    }
+}
+
+/* ========== DARK SECTIONS (Skills & Projects) ========== */
+.exp {
+    padding: 10.1rem 7.5rem;
+    background: #0c0909;
+    color: rgb(235, 235, 235);
+}
+
+.exp h3 {
+    background: #0c0909;
+    color: rgb(220, 20, 20);
+}
+
+.exp img {
+    border-radius: 10px;
+    width: 30vw;
+    min-width: 250px;
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 10px 30px;
+}
+
+.exp-left {
+    order: 2;
+}
+
+/* ========== SKILLS CARDS ========== */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.skill-card {
+    background: #1a1414;
+    padding: 1.8rem 1.2rem;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    border: 1px solid transparent;
+}
+
+.skill-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(220, 20, 20, 0.25);
+    border-color: #dc1414;
+}
+
+.skill-card h4 {
+    font-size: 1.4rem;
+    color: #dc1414;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.skill-card p {
+    color: #ddd;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.soft-skill {
+    border-left: 3px solid #dc1414;
+}
+
+.hard-skill {
+    border-left: 3px solid rgba(255, 255, 255, 0.25);
+}
+
+/* ========== PROJECTS GRID ========== */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+/* ========== PROJECT CARD ========== */
+/* Projects section needs relative positioning so popups anchor to it */
+#projects {
+    position: relative;
+}
+.project-card {
+    background: #1a1414;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, z-index 0s;
+    position: relative;
+    cursor: default;
+    z-index: 1;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(220, 20, 20, 0.3);
+    z-index: 50;
+    /* bring card + popup above neighbors */;
+}
+
+.project-card h4 {
+    color: #dc1414;
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.project-card p {
+    color: #ddd;
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+.project-card .tech {
+    display: inline-block;
+    background: #dc1414;
+    color: white;
+    padding: 0.2rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    margin: 0.5rem 0;
+}
+
+/* Preview indicator badge */
+.preview-indicator {
+    position: absolute;
+    top: 10px;
+    right: 14px;
+    font-size: 0.7rem;
+    color: rgba(255, 255, 255, 0.5);
+    letter-spacing: 0.4px;
+    pointer-events: none;
+    transition: color 0.25s ease, opacity 0.25s ease;
+    opacity: 0.7;
+    z-index: 2;
+}
+
+.project-card:hover .preview-indicator {
+    color: #dc1414;
+    opacity: 1;
+}
+.project-card:hover .screenshot-popup {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    /* no transform needed – stays top‑aligned */
+}
+
+/* ========== SCREENSHOT POPUP (Conversation Bubble) ========== */
+.project-card {
+    position: relative;  /* already there */
+}
+
+.screenshot-popup {
+    position: absolute;
+    /* Place popup to the left of the card, aligned with card's top */
+    right: 100%;         /* popup's right edge touches card's left edge */
+    top: 0;
+    margin-right: 20px;  /* gap between popup and card */
+    width: 480px;
+    max-width: 45vw;
+    min-width: 300px;
+    
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    z-index: 200;
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
+    padding: 8px;
+    transition: opacity 0.2s, visibility 0.2s;
+}
+
+/* Popup header / title bar */
+.popup-header {
+    background: #1a1414;
+    color: #dc1414;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-align: center;
+    padding: 6px 10px;
+    border-radius: 8px 8px 0 0;
+    letter-spacing: 0.5px;
+    margin: -6px -6px 6px -6px;
+    /* merge with popup padding */;
+}
+
+/* Screenshot image inside popup */
+.screenshot-popup img,
+.screenshot-popup video {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+    max-height: 70vh;
+    object-fit: contain;
+}
+
+/* Triangular tail (points downward toward the card) */
+.popup-tail {
+    position: absolute;
+    top: 30px;          /* aligns with card title */
+    right: -11px;
+    width: 0;
+    height: 0;
+    border-top: 11px solid transparent;
+    border-bottom: 11px solid transparent;
+    border-left: 11px solid #ffffff;
+    filter: drop-shadow(2px 0 4px rgba(0, 0, 0, 0.2));
+}
+
+/* Show popup on hover */
+.project-card:hover .screenshot-popup {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+/* ========== PROJECT LINKS (kept minimal) ========== */
+.project-links {
+    margin-top: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.project-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.85rem;
+    border-bottom: 1px solid #dc1414;
+    transition: color 0.2s, border-color 0.2s;
+}
+
+.project-links a:hover {
+    color: #dc1414;
+    border-color: white;
+}
+
+/* ========== CONTACT ========== */
+.contact {
+    padding: 9rem 7.5rem;
+    color: rgb(194, 34, 34);
+}
+
+.contact>p {
+    color: black;
+}
+
+.contact h2 {
+    font-size: clamp(4rem, 10vw, 10rem);
+    line-height: 1;
+}
+
+.free {
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+.contact-text1 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.email {
+    font-weight: 600;
+    font-size: 1.25rem;
+}
+
+/* ========== FOOTER ========== */
+hr {
+    width: 95vw;
+    margin: 0 auto;
+}
+
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 2.5rem;
+    color: rgb(194, 34, 34);
+}
+
+footer a {
+    text-decoration: none;
+    padding-inline: 1.25rem;
+    color: rgb(194, 34, 34);
+    transition: opacity 0.2s;
+}
+
+footer a:hover {
+    opacity: 0.7;
+}
+
+footer p {
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.footer-left {
+    display: flex;
+    align-items: center;
+}
+
+/* ========== RESPONSIVE BREAKPOINTS ========== */
+
+/* Tablets & smaller laptops */
+@media screen and (max-width: 1024px) {
+    .sec-des {
+        padding: 6rem 3rem;
+        gap: 2rem;
+    }
+
+    .exp {
+        padding: 7rem 3rem;
+    }
+
+    .sec-des-left {
+        width: 100%;
+    }
+
+    .sec-des h3 {
+        font-size: 2.2rem;
+    }
+
+    .name {
+        font-size: 3.5rem;
+    }
+
+    .mid-info {
+        padding: 8rem 3rem 0 3rem;
+    }
+
+    .contact {
+        padding: 6rem 3rem;
+    }
+
+    nav {
+        padding: 1.2rem 1.5rem;
+    }
+
+    .sec-des img,
+    .exp img {
+        width: 35vw;
+        min-width: 200px;
+    }
+
+    .screenshot-popup {
+        width: 350px;
+        max-width: 75vw;
+    }
+}
+
+/* Mobile devices */
+@media screen and (max-width: 768px) {
+    .screenshot-popup {
+        right: auto;
+        left: 50%;
+        top: auto;
+        bottom: calc(100% + 18px);
+        transform: translateX(-50%);
+        width: 85vw;
+        max-width: 85vw;
+        margin-right: 0;
+    }
+    .popup-tail {
+        top: auto;
+        bottom: -11px;
+        left: 50%;
+        right: auto;
+        transform: translateX(-50%);
+        border-left: 11px solid transparent;
+        border-right: 11px solid transparent;
+        border-top: 11px solid #ffffff;
+        border-bottom: none;
+    }
+}
+
+/* ========== TOUCH DEVICE FALLBACK ========== */
+/* On devices that don't support hover (most phones/tablets),
+   the popup still appears on tap via :hover behaviour.
+   Additionally, :focus-within provides extra support. */
+@media (hover: none) {
+    .project-card:focus-within .screenshot-popup {
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+        transform: translateX(-50%) translateY(0);
+    }
+
+    .project-card:focus-within {
+        z-index: 50;
+    }
+
+    /* Make the preview indicator more obvious on touch devices */
+    .preview-indicator {
+        opacity: 0.9;
+        font-size: 0.7rem;
+        color: rgba(220, 20, 20, 0.7);
+    }
+}
+/* ========== MODAL LIGHTBOX ========== */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.9);
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.modal-content {
+    max-width: 90%;
+    max-height: 90%;
+    object-fit: contain;
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(255,255,255,0.2);
+}
+
+/* Hide video by default, show only when needed */
+#modalVideo {
+    display: none;
+}
+
+.modal-close {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: #fff;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    z-index: 1001;
+}
+
+.modal-close:hover {
+    color: #dc1414;
+}
+
+#modalCaption {
+    margin-top: 20px;
+    color: #ccc;
+    font-size: 1rem;
+    text-align: center;
+}
+.screenshot-popup img,
+.screenshot-popup video {
+    cursor: pointer;
+}
